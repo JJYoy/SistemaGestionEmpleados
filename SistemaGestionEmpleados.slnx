@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Empleado.BL/Empleado.BL.csproj" />
+  <Project Path="Empleado.Model/Empleado.Model.csproj" />
+  <Project Path="SistemaGestionEmpleados/Empleado.UI.csproj" />
+</Solution>
